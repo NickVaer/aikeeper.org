@@ -1,0 +1,39 @@
+# AI Keeper
+
+> Independent, English-language analysis of the infrastructure, energy, capital and business decisions behind artificial intelligence. Written for investors, founders and technology professionals.
+
+Editorial approach and how evidence is separated from assumptions: https://aikeeper.org/methodology/
+
+## Analysis
+
+- [What it really costs to deploy AI in a company.](https://aikeeper.org/analysis/cost-of-deploying-ai/): The model bill is usually the smallest line. A worked example across seven cost layers shows where the budget, and the risk, actually sit.
+- [An invoice-checking pilot, from baseline to decision.](https://aikeeper.org/analysis/invoice-checking-pilot/): A worked example of human review, exception handling and the real cost of an AI-assisted task. Includes a downloadable pilot scorecard.
+- [How much can better data-center efficiency save?](https://aikeeper.org/analysis/pue-comparison-worked-example/): An energy-only comparison with explicit inputs, a sensitivity test and a rate change that reverses the result.
+- [A backup model is only the beginning of recovery.](https://aikeeper.org/analysis/fallback-recovery-exercise/): A constructed recovery drill: define the service, budget the switch and test the dependencies beyond the endpoint.
+- [Why available power matters more than announced capacity](https://aikeeper.org/analysis/power-has-a-date/): A megawatt figure tells you little until you know when it can become a working service. A practical framework for reading a power offer.
+- [AI capacity, utilization and revenue: what is the difference?](https://aikeeper.org/analysis/utilization-is-not-revenue/): Capacity, electrical load and billable utilization answer different questions. Mixing them can turn a tidy spreadsheet into an unreliable business case.
+- [The token price is not the cost of the task.](https://aikeeper.org/analysis/token-price-is-not-task-cost/): A cheaper model call can produce a more expensive workflow. Compare accepted outcomes, including retries, review and the cost of mistakes.
+- [Before you buy a platform, choose one workflow.](https://aikeeper.org/analysis/pilot-before-platform/): A narrow AI pilot can answer a commercial question. A broad technology rollout often leaves the question undefined.
+- [Your AI stack is also a dependency map.](https://aikeeper.org/analysis/supplier-dependencies/): Model access is one dependency among many. Trace compute, data, tooling and commercial terms before a supplier becomes difficult to replace.
+- [AI sovereignty is a stack of decisions.](https://aikeeper.org/analysis/sovereignty-is-a-stack/): A local data center does not answer every question about control. Separate the physical location, ownership and operating dependencies.
+- [The AI Economy Map](https://aikeeper.org/analysis/ai-economy-map/): A six-layer guide to who builds, who pays and what can stop delivery across the AI economy.
+- [Why cheap electricity is not enough for an AI data center](https://aikeeper.org/analysis/cheap-electricity/): An energy rate becomes meaningful inside a complete view of delivery, costs and the customer who will pay.
+
+## Topics
+
+- [The five lenses](https://aikeeper.org/topics/): Explore infrastructure, energy, capital, geopolitics and business application through AI Keeper’s five connected lenses.
+- [Infrastructure](https://aikeeper.org/topics/infrastructure/): Trace the chain from equipment to a working service. Capacity matters when it can support the workload a customer actually needs.
+- [Energy](https://aikeeper.org/topics/energy/): Read the power offer, define the capacity boundary and connect energy costs to the service being sold.
+- [Economics](https://aikeeper.org/topics/capital/): Separate revenue, contribution and cash requirements. A capacity announcement or a large funding number cannot establish the economics of delivery.
+- [Geopolitics](https://aikeeper.org/topics/geopolitics/): Understand where a system operates, who controls each layer and which assumptions about access need to be reviewed.
+- [Practical AI](https://aikeeper.org/topics/application/): Start with an accepted customer outcome. Compare quality, human review and total task cost before expanding the commitment.
+
+## Optional
+
+- [Start here](https://aikeeper.org/start-here/): A guided reading route through the AI economy: the map, the constraints, the commercial unit and the useful task.
+- [Resources](https://aikeeper.org/resources/): Free AI economy briefing, energy-cost calculator, glossary and a downloadable evidence register.
+- [Energy-cost calculator](https://aikeeper.org/tools/energy-calculator/): Compare IT capacity, average electrical load, PUE and energy rates in two transparent hypothetical scenarios.
+- [The plain-English glossary](https://aikeeper.org/glossary/): Twenty-four AI economy terms, explained plainly and connected to useful questions.
+- [About](https://aikeeper.org/about/): AI Keeper connects technology, infrastructure, energy, economics and geopolitics to help readers understand the AI economy.
+- [Editorial approach](https://aikeeper.org/methodology/): How AI Keeper distinguishes evidence, interpretation and assumptions, handles examples and invites corrections.
+- [Contact](https://aikeeper.org/contact/): Send AI Keeper a research question, correction or collaboration enquiry.
