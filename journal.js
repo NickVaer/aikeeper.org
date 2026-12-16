@@ -133,4 +133,17 @@
       window.gtag('event', 'x_profile_click', { placement: link.dataset.xFollow, transport_type: 'beacon' });
     }
   });
+  // The Beehiiv form iframe tells the page about a completed signup with a 'beehiiv:submitted' message.
+  // Only the email form's own iframe is trusted, and only a placement label is sent, never the email.
+  const beehiivOrigin = 'https://subscribe-forms.beehiiv.com';
+  let signupTracked = false;
+  window.addEventListener('message', event => {
+    if (event.origin !== beehiivOrigin || event.data?.type !== 'beehiiv:submitted' || signupTracked) return;
+    const frame = $$('iframe').find(f => f.contentWindow === event.source);
+    if (!frame) return;
+    if (!(production && choice === 'accepted' && analyticsLoaded && typeof window.gtag === 'function')) return;
+    signupTracked = true;
+    const placement = frame.closest('[data-signup]')?.dataset.signup || 'other';
+    window.gtag('event', 'sign_up', { method: 'beehiiv_newsletter', placement, transport_type: 'beacon' });
+  });
 })();
