@@ -17,7 +17,7 @@ Editorial approach and how evidence is separated from assumptions: https://aikee
 - [Your AI stack is also a dependency map.](https://aikeeper.org/analysis/supplier-dependencies/): Model access is one dependency among many. Trace compute, data, tooling and commercial terms before a supplier becomes difficult to replace.
 - [AI sovereignty is a stack of decisions.](https://aikeeper.org/analysis/sovereignty-is-a-stack/): A local data center does not answer every question about control. Separate the physical location, ownership and operating dependencies.
 - [The AI Economy Map](https://aikeeper.org/analysis/ai-economy-map/): A six-layer guide to who builds, who pays and what can stop delivery across the AI economy.
-- [Why cheap electricity is not enough for an AI data center](https://aikeeper.org/analysis/cheap-electricity/): An energy rate becomes meaningful inside a complete view of delivery, costs and the customer who will pay.
+- [Why cheap electricity is not enough for an AI data center](https://aikeeper.org/analysis/cheap-electricity/): AI data centers are capital-heavy and grid-constrained: the IEA sees about 20% of planned projects at risk of delay. Why a low tariff alone cannot make a site viable.
 
 ## Topics
 
