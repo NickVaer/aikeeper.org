@@ -6,6 +6,7 @@ Editorial approach and how evidence is separated from assumptions: https://aikee
 
 ## Analysis
 
+- [Who pays to power the ten biggest AI data centers? A map.](https://aikeeper.org/analysis/ai-data-center-power-map/): A map of the ten largest AI data centers: where each gets its electricity, and who pays. For six of them, public records don’t settle the second question.
 - [Three data center loans, past the headline.](https://aikeeper.org/analysis/ai-deals-past-the-headline-1/): Duos, WhiteFiber and Soluna borrowed money in December 2026. The SEC filings add a second fee, a tenant’s name and the real cost of a 0% loan.
 - [What it really costs to deploy AI in a company.](https://aikeeper.org/analysis/cost-of-deploying-ai/): The model bill is usually the smallest line. A worked example across seven cost layers shows where the budget, and the risk, actually sit.
 - [An invoice-checking pilot, from baseline to decision.](https://aikeeper.org/analysis/invoice-checking-pilot/): A worked example of human review, exception handling and the real cost of an AI-assisted task. Includes a downloadable pilot scorecard.
